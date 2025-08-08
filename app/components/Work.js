@@ -82,17 +82,20 @@ export default function Work() {
 
       {/* Show More Button */}
       <Link
-        href="/projects"
-        className={`flex w-1/5 items-center my-3 mx-auto mt-15 text-lg gap-2 px-10 py-1 border rounded-full transition-all duration-300 cursor-pointer justify-center
-        ${
-          darkMode
-            ? "border-white text-white hover:bg-white hover:text-black"
-            : "border-black text-black hover:bg-black hover:text-white"
-        }`}
-      >
-        Show More
-        <Image src={assets.right_arrow} alt="Arrow" width={16} height={16} />
-      </Link>
+  href="/projects"
+  className={`flex items-center my-3 mx-auto mt-15 text-lg gap-2 px-6 py-2 border rounded-full transition-all duration-300 cursor-pointer justify-center
+    w-full sm:w-3/5 md:w-1/5
+    ${
+      darkMode
+        ? "border-white text-white hover:bg-white hover:text-black"
+        : "border-black text-black hover:bg-black hover:text-white"
+    }
+  `}
+>
+  Show More
+  <Image src={assets.right_arrow} alt="Arrow" width={16} height={16} />
+</Link>
+
     </section>
   );
 }

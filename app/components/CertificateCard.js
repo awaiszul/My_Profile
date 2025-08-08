@@ -20,29 +20,7 @@ export default function CertificateCard({ certificate }) {
   return (
     <div className="border-white rounded-md p-4 shadow-lg hover:shadow-lg transition duration-300 bg-white dark:bg-gray-800 text-black dark:text-white">
       {/* PDF Preview */}
-      <div
-        className="mb-4 w-full h-48 border rounded overflow-hidden relative flex items-center justify-center bg-gray-100 dark:bg-gray-700"
-        style={{ overflow: "hidden" }}
-      >
-        {!showDummy ? (
-          <iframe
-            src={certificate.pdfUrl}
-            title={`${certificate.title} Preview`}
-            className="absolute top-0 left-0"
-            style={{
-              width: "110%",
-              height: "110%",
-              border: "none",
-              pointerEvents: "none",
-            }}
-            sandbox="allow-same-origin allow-presentation"
-            onLoad={() => setIframeLoaded(true)}
-          />
-        ) : (
-          // Dummy fallback
-          <FaFilePdf className="text-red-600 text-9xl" />
-        )}
-      </div>
+     
 
       <h3 className="text-xl font-semibold mb-2">{certificate.title}</h3>
       <p className="text-sm mb-1">
